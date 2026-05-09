@@ -49,7 +49,7 @@ jobs:
 
       # password: GHCR_PAT (gittoken.txt) tercih; yoksa GITHUB_TOKEN. GHCR_PAT = repo Secret.
       - name: Log in to GHCR
-        uses: docker/login-action@v3
+        uses: docker/login-action@v4
         with:
           registry: ghcr.io
           username: ${{ github.repository_owner }}
